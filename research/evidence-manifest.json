@@ -1,0 +1,10 @@
+{
+  "filename": "relispline-0.5.0-evidence.tar.xz",
+  "bytes": 14126972,
+  "sha256": "5e8e08f2a0d5289030760395e9099af1e8b78539ce32f4afb334f7145c228fe4",
+  "uncompressed_bytes": 802302724,
+  "record_files": 2478,
+  "source_objects": 235,
+  "snapshots": 10,
+  "compression": "solid tar.xz; Python tarfile/lzma; no data reduction"
+}

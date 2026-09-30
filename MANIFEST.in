@@ -1,0 +1,12 @@
+include README.md LICENSE NOTICE.md requirements-lock.txt
+recursive-include docs *.md *.svg
+recursive-include examples *.csv *.html
+recursive-include tests *.py *.edf *.json
+recursive-include research *.py *.json *.md *.csv
+recursive-include benchmarks *.py *.json
+prune evidence
+prune out
+prune .venv
+prune .cache
+prune .tmp
+global-exclude __pycache__ *.py[cod]

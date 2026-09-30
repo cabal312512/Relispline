@@ -1,0 +1,109 @@
+{
+  "source": "mitdb",
+  "record": "100",
+  "partition": "development",
+  "source_metadata": {
+    "id": "mitdb",
+    "priority": 2,
+    "source": "https://physionet.org/content/mitdb/1.0.0/",
+    "version": "1.0.0",
+    "license": "Open Data Commons Attribution License v1.0",
+    "authors": "George Moody and Roger Mark, MIT / Beth Israel Hospital",
+    "development_record": "100",
+    "pair_rule": "The two stored ECG channels in header order, both mV; retain individual record lead labels. They are different spatial projections, not repeated measurements of one lead.",
+    "meaning": "Relative ordering of two simultaneous ECG lead voltages as a mathematical trace comparison, not clinical equivalence or diagnostic preservation.",
+    "format": "WFDB 212",
+    "future_records": [
+      "101",
+      "102",
+      "103"
+    ],
+    "epsilon_absolute_candidates": [
+      0.02,
+      0.1
+    ]
+  },
+  "download_records": [
+    {
+      "url": "https://physionet.org/files/mitdb/1.0.0/100.hea",
+      "requested_prefix_bytes": 8192,
+      "utc": "2026-09-30T08:45:31Z",
+      "http_status": 206,
+      "headers": {
+        "Server": "nginx/1.22.1",
+        "Date": "Wed, 30 Sep 2026 08:45:33 GMT",
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": "143",
+        "Last-Modified": "Thu, 30 Jul 1992 05:36:18 GMT",
+        "Connection": "close",
+        "Content-Disposition": "inline; filename=100.hea",
+        "ETag": "\"2a777fd2-8f\"",
+        "Content-Security-Policy": "sandbox; default-src 'self'",
+        "Content-Range": "bytes 0-142/143"
+      },
+      "path": "data/phase3/development/mitdb/100/record.hea",
+      "sha256": "60ebc904c7bf3e04d142638d3fd5c903e8dc9f10f1ea3264e07926aa089ee75e",
+      "status": "saved",
+      "bytes_read": 143,
+      "wall_seconds": 2.141935200022999
+    },
+    {
+      "url": "https://physionet.org/files/mitdb/1.0.0/100.dat",
+      "requested_prefix_bytes": 768,
+      "utc": "2026-09-30T08:45:33Z",
+      "http_status": 206,
+      "headers": {
+        "Server": "nginx/1.22.1",
+        "Date": "Wed, 30 Sep 2026 08:45:34 GMT",
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "768",
+        "Last-Modified": "Thu, 30 Jul 1992 05:36:18 GMT",
+        "Connection": "close",
+        "Content-Disposition": "inline; filename=100.dat",
+        "ETag": "\"2a777fd2-1dc130\"",
+        "Content-Security-Policy": "sandbox; default-src 'self'",
+        "Content-Range": "bytes 0-767/1950000"
+      },
+      "path": "data/phase3/development/mitdb/100/raw_prefix.dat",
+      "sha256": "753f27b02c1be98cb19785c5a905d19a1b380badddff59cdc3aa8470dc6be997",
+      "status": "saved",
+      "bytes_read": 768,
+      "wall_seconds": 1.2154578999616206
+    }
+  ],
+  "decode": {
+    "format": "WFDB212",
+    "labels": [
+      "MLII",
+      "V5"
+    ],
+    "units": [
+      "mV",
+      "mV"
+    ],
+    "sampling_hz_exact": "360",
+    "decoded_samples": 256,
+    "calibration": [
+      {
+        "gain_exact": "200",
+        "baseline": 1024,
+        "unit": "mV",
+        "initial_digital": 995
+      },
+      {
+        "gain_exact": "200",
+        "baseline": 1024,
+        "unit": "mV",
+        "initial_digital": 1011
+      }
+    ],
+    "transform": "(digital-baseline)/gain using exact Fraction then rounded binary64; x=index/header_hz; no added filters",
+    "time_origin": "first stored sample = 0 seconds",
+    "header_initial_samples_verified": true
+  },
+  "pair_sha256": "afc80c24cb3dfe2f12e91d0c8e8f6317be2a4d4d8adbabbb0678a1e3bf0bd542",
+  "screening_protocol_sha256": "68c1fda889cb945540a695215d751ecfa05eb2e59004abd9b3c288f651e7f40b",
+  "rows_not_deleted": true,
+  "missing_policy": "reject complete fixed block, no repair",
+  "new_signal_transforms": false
+}

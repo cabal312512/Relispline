@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv -text
+*.edf -text
+*.png -text
+*.ico -text
+*.svg -whitespace
+*.csv -whitespace

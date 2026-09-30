@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relispline"
+version = "0.5.0"
+description = "Audited strict multi-curve simplification with explicit shared-time byte costs"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+license = "MIT"
+readme = "README.md"
+authors = [{name = "cabal312512"}]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "build>=1"]
+comparison = ["tsdownsample>=0.1.3"]
+
+[project.urls]
+Homepage = "https://github.com/cabal312512/Relispline"
+Documentation = "https://github.com/cabal312512/Relispline/tree/main/docs"
+Issues = "https://github.com/cabal312512/Relispline/issues"
+
+[project.scripts]
+relispline = "relispline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["relispline*", "benchmarks"]
+
+[tool.setuptools.package-data]
+relispline = ["assets/*.csv", "assets/*.json", "assets/*.md", "assets/*.js", "assets/*.svg", "assets/*.png", "assets/*.ico"]
+benchmarks = ["config.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --basetemp=.pytest-tmp"

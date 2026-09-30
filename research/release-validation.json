@@ -1,0 +1,77 @@
+{
+  "package": "Relispline 0.5.0",
+  "numerical_behavior_changed": false,
+  "regression": {
+    "passed": 545,
+    "failed": 0,
+    "seconds": 104.42
+  },
+  "initial_publication_failures": {
+    "count": 7,
+    "reason": "Missing relocated test fixtures and omitted legacy benchmark command module",
+    "resolution": "Restored fixtures, corrected test-only paths and retained benchmark runner; full suite rerun"
+  },
+  "representative": true,
+  "raw_aggregate_recomputation": {
+    "passed": true,
+    "formal_rows": 1824,
+    "fixed_index_rows": 504,
+    "method_configurations": 672,
+    "product_configurations": 88
+  },
+  "offline_installation": {
+    "offline": true,
+    "checks": [
+      {
+        "passed": true,
+        "version": "0.5.0",
+        "decoded_audit": true,
+        "cli": true,
+        "packaged_assets": true,
+        "kind": "wheel",
+        "artifact": "relispline-0.5.0-py3-none-any.whl",
+        "bytes": 169251,
+        "sha256": "f394dc86dd855e165c5a4b1c7a6b7530db06ef5266693f37db4fde8f191f9d14",
+        "members": 53
+      },
+      {
+        "passed": true,
+        "version": "0.5.0",
+        "decoded_audit": true,
+        "cli": true,
+        "packaged_assets": true,
+        "kind": "sdist",
+        "artifact": "relispline-0.5.0.tar.gz",
+        "bytes": 420886,
+        "sha256": "0ace76dd2e95427aadf7a4e682f9ef637061eea27f3d94916266c3c96b80368e",
+        "members": 128
+      }
+    ]
+  },
+  "browser": {
+    "passed": true,
+    "desktop": true,
+    "mobile_width": 390,
+    "light_dark": true,
+    "languages": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "live_and_offline": true,
+    "icon_sizes_checked": [
+      16,
+      24,
+      32,
+      48,
+      64,
+      96
+    ],
+    "owned_processes_stopped": true
+  },
+  "distribution_note": "Local candidate packages verified here. Formal release packages are rebuilt and independently installed by the workflow from the exact release tag. Local hashes do not identify those later build artifacts.",
+  "documented_cli_commands": {
+    "passed": true,
+    "commands": 8
+  }
+}
