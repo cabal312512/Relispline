@@ -74,5 +74,3 @@ Stored binary64 values are interpreted exactly. Guarantees concern their piecewi
 - [Data and third-party notices](NOTICE.md)
 
 Original code and icon: MIT, © 2026 cabal312512. Data retain their own licenses. Relispline is the public name of the project previously developed as CrossGuard; archived records preserve their historical identities.
-
-中文：严格保留曲线关系和原始点，提供误差约束、独立审核及实际字节成本比较。界面支持明暗主题与中英日切换。研究结果、失败案例和复现材料统一收录于上述英文文档。
