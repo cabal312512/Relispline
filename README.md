@@ -23,7 +23,7 @@ python -m venv .venv
 
 On Windows, use `.venv\Scripts\python.exe` in place of `.venv/bin/python`. Open the local address printed by the command; the multi-curve view is at `/many`. The application sends no data to an external service.
 
-The [v0.5.0 release](https://github.com/cabal312512/Relispline/releases/tag/v0.5.0) contains a wheel, source distribution, checksums and research evidence archive. Download the wheel and install its local filename with the same environment's `python -m pip install`. This project has not been published to PyPI.
+The [v0.5.1 release](https://github.com/cabal312512/Relispline/releases/tag/v0.5.1) contains a wheel, source distribution, public research collection, checksums and historical evidence archive. This update expands documentation and reproduction checks while retaining the 0.5.0 numerical implementation. Download the wheel and install its local filename with the same environment's `python -m pip install`. This project has not been published to PyPI.
 
 ```sh
 python -m relispline compress-bytes examples/bytes.csv --columns A B C --epsilon 2 0 0 --mode research --out out/toy.cgz --report out/toy.json
@@ -67,10 +67,16 @@ Stored binary64 values are interpreted exactly. Guarantees concern their piecewi
 
 ## Research and reuse
 
+- [Research history: five studies, decisions and failed approaches](docs/research-history.md)
+- [Independent checks and practical limitations](docs/validation.md)
 - [Experiment design and integrated results](docs/experiments.md)
 - [Regenerate tables/figures or rerun representative cases](docs/reproduction.md)
+- [Historical protocols and cohort definitions](research/protocols/README.md)
 - [Related work and contribution boundaries](docs/related-work.md)
 - [Evidence index and source correspondence](research/README.md)
 - [Data and third-party notices](NOTICE.md)
 
 Original code and icon: MIT, © 2026 cabal312512. Data retain their own licenses. Relispline is the public name of the project previously developed as CrossGuard; archived records preserve their historical identities.
+
+The public research collection covers the five original software studies.
+Unpublished research and manuscript materials are kept outside this repository.

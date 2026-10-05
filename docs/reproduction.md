@@ -6,6 +6,7 @@ Two paths are deliberately separate. Regenerating a historical table does not re
 
 ```sh
 python research/summarize.py --out out/tables
+python research/verify_history.py
 python -m pip install --cache-dir .cache/pip matplotlib==3.10.0
 python research/plot.py --out out/figures
 ```
@@ -16,6 +17,7 @@ To independently rebuild **all byte configuration aggregates from original measu
 
 ```sh
 python research/verify_evidence.py evidence
+python research/verify_history.py --evidence evidence
 python research/summarize.py --evidence evidence --out out/raw-recomputed
 ```
 
@@ -29,7 +31,7 @@ python -m pip install --cache-dir .cache/pip '.[dev]'
 python -m pytest
 ```
 
-This executes the byte counterexample with point/BR/joint methods; encodes, decodes and re-audits with two auditors; checks the ordered-window example and independent-grid example; and compresses a small actual temperature development excerpt. It performs no download and no large benchmark campaign. Results refuse to overwrite an existing output. Numerical runtime code is unchanged apart from package-name references; [source mapping](../research/source-map.json) records the publication correspondence.
+This compares the strict scanner and both exact-sweep arithmetic backends with an independent auditor; checks restricted and ordered windows and an explicit strict fallback; runs the byte counterexample with point/BR/joint methods; encodes, decodes and re-audits with two auditors; checks independent grids; and compresses a small temperature development excerpt. It performs no download and no large benchmark campaign. Results refuse to overwrite an existing output. Version 0.5.1 retains the 0.5.0 numerical implementation; only runtime version metadata changes. The [source mapping](../research/source-map.json) records the earlier publication correspondence.
 
 ## Historical source and complete protocols
 
@@ -44,7 +46,7 @@ The restoration tool supplies a clearly labeled minimal README for historical pa
 
 Use an isolated environment for reconstructed historical packages (`crossguard`), never the current `relispline` namespace. `byte-final-r1`, `byte-first-freeze`, `byte-initial`, `point-final` and `point-initial` are numerical overlays; apply a desired overlay over the relevant complete base in a separate work directory after checking its manifest. The restore tool intentionally refuses existing directories; use a separate overlay directory and explicitly copy selected files. Restoring an old implementation does not grant permission to reuse its final data as unseen development evidence.
 
-Fixed evaluation scripts, seeds, options, limits and source URLs are under reconstructed `benchmarks/` and `research/`; original phase identifiers remain only as experiment identities. `protocols/` gives the small direct-access configuration index. Full historical campaign scripts may expect their recorded workspace/data layout and budget ledgers; representative checks above are the supported lightweight reproduction entry. Long full campaigns are optional and require explicit new output locations and fresh budget accounting, not overwriting saved rows.
+Fixed evaluation scripts, seeds, options, limits and source URLs are under reconstructed `benchmarks/` and `research/`; original phase identifiers remain only as experiment identities. The [protocol index](../research/protocols/README.md) gives direct-access configurations. Full historical campaign scripts may expect their recorded workspace/data layout and budget ledgers; representative checks above are the supported lightweight reproduction entry. Long full campaigns are optional and require explicit new output locations and fresh budget accounting, not overwriting saved rows.
 
 ## Data acquisition and transformations
 

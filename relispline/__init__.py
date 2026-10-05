@@ -5,7 +5,7 @@ import numbers
 from .audit import audit_pair, audit_pair_reference
 from .core import compute_indices, validate_input
 
-__version__ = "0.5.0"
+__version__ = "0.5.1"
 __all__ = ["simplify_pair", "audit_pair", "audit_pair_reference", "audit_event_window", "audit_ordered_event_window", "window_sweep", "delta_from_pixels", "__version__"]
 __all__ += ["simplify_many", "audit_many"]
 __all__ += ["simplify_bytes", "audit_bytes"]

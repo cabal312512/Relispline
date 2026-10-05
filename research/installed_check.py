@@ -1,10 +1,12 @@
 """Run outside the checkout with isolated Python to verify installed artifacts."""
-import json,subprocess,sys,tempfile,os
+import json,subprocess,sys,tempfile,os,importlib.metadata
 from pathlib import Path
 import relispline
 from relispline import simplify_bytes,audit_bytes,compress_bytes
 from relispline.byte_codec import decode_bytes,unwrap_zlib
 def main():
+    assert relispline.__version__==importlib.metadata.version('relispline')
+    assert relispline.__version__==os.environ.get('RELEASE_VERSION',relispline.__version__)
     x=[0,1,2,3];ys={'A':[0,1,2,3],'B':[2,3,4,5]}
     r=simplify_bytes(x,ys,epsilon=0,time_limit=5)
     assert r['total_vertices']==4 and r['optimal']

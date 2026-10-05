@@ -1,14 +1,16 @@
-Relispline 0.5.0 is the first unified public release of the project developed as CrossGuard. Original code and icon are MIT licensed, © 2026 cabal312512; datasets retain their own licenses.
+Relispline 0.5.1 expands the public research collection and strengthens release checks. The numerical implementation and file formats remain those of 0.5.0; this is a documentation and reproducibility release, not a new algorithm or benchmark campaign.
 
-- Strict relation-preserving simplification for 2–8 curves with independent original grids and per-curve error bounds.
-- Exact common-grid solvers, separately named ordered event windows, independent auditors, CLI and an offline-capable local UI with three languages and light/dark themes.
-- Shared-time byte encoding, exact per-curve byte best response, optional joint search and finite-budget file selection. CG04/CG05/CGZ1 remain compatible format identifiers.
-- Integrated English methods, complete result tables, reproducible plots and one curated research archive with raw configuration records, source/data provenance, profiles, ablations and reconstructible historical code.
+- A unified history of the five original software studies, including counterexamples, strong controls, profile revisions, failures and limits.
+- Direct access to eleven unchanged historical protocols and two additional summaries, with hashes and optional exact comparison against the published evidence archive.
+- Representative execution of strict solvers, restricted/ordered windows, explicit fallback, independent grids, shared-time byte methods and decoded audits.
+- Checks for excluded private materials, artifact contents and installed wheel/source distributions.
 
-Same-format best response reduced main-cohort raw bytes by 4.06% on temperature and 0.35% on EEG compared with point-objective outputs. Joint search won/tied/lost against best response in 1/65/6 of 72 configurations. Large EEG file savings were zero; temperature 8×8192 produced a file 48.57% larger than the best original reference under its finite budget. These observations, representation changes and encoding-only gains are reported separately. Global compressed optimality is not claimed.
+The historical findings remain unchanged: same-format byte best response saved 4.06% on temperature and 0.35% on EEG; joint search won/tied/lost in 1/65/6 configurations. Large EEG savings were zero, and temperature at 8x8192 produced a file 48.57% larger than the best original reference under its finite budget. The documentation retains these limitations.
 
-Install the attached wheel inside a virtual environment (`python -m pip install <downloaded-wheel>`); Python 3.10+ and NumPy are required. For offline installation, obtain a compatible NumPy wheel separately. No PyPI publication is made.
+Install the attached wheel in a project-local environment with `python -m pip install <downloaded-wheel>`. Python 3.10+ and NumPy are required; offline installation also needs a compatible NumPy wheel. No PyPI publication is made. Original code uses MIT; third-party data and fixtures retain the licenses in `NOTICE.md`.
 
-[Quick start](https://github.com/cabal312512/Relispline#install-and-run) · [Experiments](https://github.com/cabal312512/Relispline/blob/v0.5.0/docs/experiments.md) · [Reproduction](https://github.com/cabal312512/Relispline/blob/v0.5.0/docs/reproduction.md) · [Data licenses](https://github.com/cabal312512/Relispline/blob/v0.5.0/NOTICE.md)
+Attachments include the wheel, source distribution, a convenient public research ZIP and `SHA256SUMS`. The byte-identical `relispline-0.5.0-evidence.tar.xz` is retained under its original name and hash because it contains historical observations, not new 0.5.1 experiments. It supplies raw records, profiles, provenance and reconstructible source.
 
-Verify attachments against `SHA256SUMS`. The wheel and source distribution are built from the tagged source; the evidence archive preserves historical experiment identities rather than representing a new rerun under the renamed package.
+[Quick start](https://github.com/cabal312512/Relispline/tree/v0.5.1#install-and-run) · [Research history](https://github.com/cabal312512/Relispline/blob/v0.5.1/docs/research-history.md) · [Experiments](https://github.com/cabal312512/Relispline/blob/v0.5.1/docs/experiments.md) · [Reproduction](https://github.com/cabal312512/Relispline/blob/v0.5.1/docs/reproduction.md)
+
+Unpublished studies and manuscript materials are outside this release.

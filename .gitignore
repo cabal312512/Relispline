@@ -13,3 +13,16 @@ out/
 evidence/
 .env
 .env.*
+research/paper/
+research/dcc_*/
+*.pdf
+*.tex
+*.bib
+*.bst
+*.cls
+*.aux
+*.prof
+CLOSEOUT_REPORT*
+CLAIM_EVIDENCE_MAP*
+THEORY_RIGIDITY*
+*Prompt*

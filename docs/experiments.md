@@ -4,6 +4,8 @@ The research investigates three different questions: what a representation permi
 
 Public Relispline 0.5.0 renames the earlier CrossGuard implementation and updates packaging, documentation and the icon. Numerical methods and historical measurements are frozen. Archived source snapshots map measurements to the code that produced them; publication regression results are separate from historical timing. No old experiment is presented as having been rerun under the new name.
 
+Version 0.5.1 adds the [research history](research-history.md), protocol access and reproduction checks. All numerical results on this page are the historical five-study evidence; no later unpublished evaluation is included.
+
 ## Data, protocols and measurement
 
 Latest point/byte studies use two independently collected datasets: UCI Appliances Energy Prediction (one house, T1–T8 temperatures, °C, 10-minute samples), and EEGMMIDB 1.0.0 (C3, C4, FC3, FC4, CP3, CP4, F3, F4, native μV, 160 Hz). Prefixes of the declared channel order give p=2/4/8. Tolerances are temperature 0.05/0.2 °C and EEG 2/8 μV. No normalization, smoothing, time shifts, missing-row deletion or favorable-crossing selection was used.

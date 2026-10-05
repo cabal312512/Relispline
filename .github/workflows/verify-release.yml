@@ -15,6 +15,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install '.[dev]'
+      - run: python research/check_public_tree.py
+      - run: python research/verify_history.py
       - run: python -m pytest
       - run: python research/reproduce.py --out out/representative.json
       - run: python research/summarize.py --out out/tables
@@ -34,6 +36,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Read the release version
+        run: |
+          python - <<'PY'
+          import os,tomllib
+          from pathlib import Path
+          version=tomllib.loads(Path('pyproject.toml').read_text())['project']['version']
+          with open(os.environ['GITHUB_ENV'],'a') as f:f.write(f'RELEASE_VERSION={version}\nRELEASE_TAG=v{version}\n')
+          PY
       - name: Create the release tag without replacing existing history
         shell: bash
         run: |
@@ -41,19 +51,20 @@ jobs:
           import json,os,urllib.request,urllib.error
           repo=os.environ['GITHUB_REPOSITORY'];sha=os.environ['GITHUB_SHA']
           headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'Relispline-release'}
-          url=f'https://api.github.com/repos/{repo}/git/refs/tags/v0.5.0'
+          release_tag=os.environ['RELEASE_TAG']
+          url=f'https://api.github.com/repos/{repo}/git/refs/tags/{release_tag}'
           try:
               with urllib.request.urlopen(urllib.request.Request(url,headers=headers)) as r:tag=json.load(r)
               assert tag['object']['sha']==sha, 'Existing tag points to different code; refuse replacement'
           except urllib.error.HTTPError as e:
               if e.code!=404:raise
-              body=json.dumps({'ref':'refs/tags/v0.5.0','sha':sha}).encode()
+              body=json.dumps({'ref':f'refs/tags/{release_tag}','sha':sha}).encode()
               req=urllib.request.Request(f'https://api.github.com/repos/{repo}/git/refs',data=body,headers=headers,method='POST')
               with urllib.request.urlopen(req) as r:assert r.status==201
           PY
-          git fetch origin tag v0.5.0
+          git fetch origin tag "$RELEASE_TAG"
           mkdir -p tagged-source
-          git archive v0.5.0 | tar -x -C tagged-source
+          git archive "$RELEASE_TAG" | tar -x -C tagged-source
       - name: Build from the tagged source
         run: |
           python -m pip install build
@@ -69,19 +80,23 @@ jobs:
           (cd install-check && sdist/bin/python -I ../tagged-source/research/installed_check.py)
       - name: Retrieve and verify the curated research archive
         run: python research/prepare_release.py
-      - name: Check artifact contents and create checksums
+      - name: Check artifacts and assemble the public research collection
         run: |
           python - <<'PY'
-          import hashlib,zipfile,tarfile
+          import hashlib,zipfile,tarfile,os,subprocess
           from pathlib import Path
           for p in Path('dist').glob('*.whl'):
               with zipfile.ZipFile(p) as z:
-                  assert all(n.startswith(('relispline/','benchmarks/','relispline-0.5.0.dist-info/')) for n in z.namelist())
+                  assert all(n.startswith(('relispline/','benchmarks/',f'relispline-{os.environ["RELEASE_VERSION"]}.dist-info/')) for n in z.namelist())
           for p in Path('dist').glob('*.tar.gz'):
               with tarfile.open(p) as t:
-                  assert not any('/.venv/' in n or 'CrossGuard_phase' in n or '/evidence/' in n for n in t.getnames())
+                  assert not any('/.venv/' in n or 'CrossGuard_phase' in n or '/evidence/' in n or '/dcc_' in n or '/paper/' in n or n.endswith(('.pdf','.tex','.bib')) for n in t.getnames())
+          collection=f'dist/relispline-{os.environ["RELEASE_VERSION"]}-public-research.zip'
+          subprocess.run(['git','archive','--format=zip',f'--output={collection}',os.environ['RELEASE_TAG'],'README.md','LICENSE','NOTICE.md','requirements-lock.txt','docs','research','examples','tests/fixtures'],check=True)
+          with zipfile.ZipFile(collection) as z:
+              assert not any('/dcc_' in n or '/paper/' in n or n.endswith(('.pdf','.tex','.bib')) for n in z.namelist())
           rows=[f'{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}' for p in sorted(Path('dist').iterdir()) if p.is_file()]
           Path('dist/SHA256SUMS').write_text('\n'.join(rows)+'\n')
           PY
       - name: Publish the release and attachments
-        run: gh release create v0.5.0 dist/* --verify-tag --title 'Relispline 0.5.0' --notes-file research/release-notes.md --latest
+        run: gh release create "$RELEASE_TAG" dist/* --verify-tag --title "Relispline $RELEASE_VERSION" --notes-file research/release-notes.md --latest

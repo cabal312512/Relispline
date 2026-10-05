@@ -9,4 +9,12 @@ prune out
 prune .venv
 prune .cache
 prune .tmp
+prune research/paper
+prune research/dcc_next
+prune research/dcc_rigidity
+prune research/dcc_closeout
+prune research/dcc_submission_2027
+prune research/dcc_final_2027
+global-exclude *.pdf *.tex *.bib *.bst *.cls *.aux *.prof
+global-exclude CLOSEOUT_REPORT* CLAIM_EVIDENCE_MAP* THEORY_RIGIDITY* *Prompt* .env .env.*
 global-exclude __pycache__ *.py[cod]

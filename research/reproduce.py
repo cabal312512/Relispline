@@ -1,7 +1,7 @@
 """Small actual runs, separate from historical measurements. No network access."""
 import argparse,csv,json,time,sys
 from pathlib import Path
-from relispline import simplify_pair,simplify_many,simplify_bytes,compress_bytes,audit_bytes,audit_many
+from relispline import simplify_pair,simplify_many,simplify_bytes,compress_bytes,audit_bytes,audit_many,audit_pair_reference
 from relispline.byte_codec import encode_bytes,decode_bytes,unwrap_zlib
 ROOT=Path(__file__).resolve().parents[1]
 def read(name):
@@ -12,6 +12,22 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--out',type=Path,default=ROOT/'out/representative.json');args=ap.parse_args()
     if args.out.exists():raise FileExistsError(args.out)
     start=time.perf_counter();records=[]
+    original={'x':[0,1,2,4,7,8],'a':[0,1,0,2,1,3],'b':[2,3,2,4,3,5]}
+    strict=[]
+    for method,backend in [('exact','filtered'),('exact_sweep','filtered'),('exact_sweep','fraction')]:
+        rr=simplify_pair(**original,epsilon=.75,method=method,backend=backend)
+        assert rr['optimal'] and audit_pair_reference(original,rr['simplified'],epsilon=.75)['valid']
+        strict.append(rr['knot_count'])
+        records.append({'case':'strict-reference','method':method,'backend':backend,'result':rr})
+    assert len(set(strict))==1
+    rr=simplify_pair([0,1,2],[-3,0,5],[0,0,0],epsilon=1,mode='event_window',delta=.25)
+    assert rr['audit']['valid'] and rr['optimal'] and rr['knot_count']==2
+    records.append({'case':'restricted-window','result':rr})
+    contact={'x':[0,1,2],'a':[0,1,0],'b':[0,0,0]}
+    rr=simplify_pair(**contact,epsilon=1,mode='event_window_ordered',delta=.25)
+    assert rr['fallback_to_strict'] and rr['effective_mode']=='strict'
+    assert audit_pair_reference(contact,rr['simplified'],epsilon=1)['valid']
+    records.append({'case':'explicit-strict-fallback','result':rr})
     x,s=read('bytes.csv');original={'x':x,'series':s}
     point=simplify_many(x,s,epsilon=[2,0,0],time_limit=5)
     a=simplify_bytes(x,s,epsilon=[2,0,0],method='best_response',time_limit=5)
@@ -21,8 +37,9 @@ def main():
         assert audit_bytes(original,decoded,epsilon=[2,0,0])['valid']
         assert audit_many(original,decoded,epsilon=[2,0,0])['valid']
         records.append({'case':'byte-counterexample','method':name,'vertices':r['total_vertices'],'bytes':len(encoded),'optimal':r['optimal'],'result':r})
-    assert records[0]['vertices']==10 and records[0]['bytes']==231
-    assert min(v['bytes'] for v in records[1:])==226
+    byte_records=records[-3:]
+    assert byte_records[0]['vertices']==10 and byte_records[0]['bytes']==231
+    assert min(v['bytes'] for v in byte_records[1:])==226
     blob,report=compress_bytes(x,s,epsilon=[2,0,0],mode='research',time_limit=5)
     assert blob and audit_bytes(original,decode_bytes(unwrap_zlib(blob)),epsilon=[2,0,0])['valid']
     records.append({'case':'byte-product','bytes':len(blob),'report':report})

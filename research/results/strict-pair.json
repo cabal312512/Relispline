@@ -1,0 +1,567 @@
+{
+  "scope": "Historical public pilot from the original strict-pair study; not new validation. The pilot is incomplete.",
+  "archive_path": "results/pilot/summary.json",
+  "source_sha256": "a4809f3dd26cc0e728b1a3103d885fa2acb8ce39b83896d53ef1a4ede570ec42",
+  "summary": {
+    "manifest": {
+      "profile": "pilot",
+      "partition": "all",
+      "case_count_scheduled": 80,
+      "jobs_scheduled": 240,
+      "methods": [
+        "independent_lttb",
+        "uniform",
+        "union_lttb",
+        "anchor",
+        "local",
+        "corridor",
+        "release"
+      ],
+      "epsilon_range_ratios": [
+        0.005,
+        0.02,
+        0.08
+      ],
+      "budget": {
+        "per_process_seconds": 60,
+        "cumulative_seconds": 600
+      },
+      "software_versions": {
+        "python": "3.12.14",
+        "numpy": "2.5.3",
+        "platform": "Windows-11-10.0.26100-SP0",
+        "crossguard": "0.1.0",
+        "pytest": "9.1.1",
+        "tsdownsample": "0.1.5.1",
+        "implementation": "Python/NumPy (reference LTTB, not native tsdownsample)"
+      },
+      "source_digest": "6c32a1997cbcfe63cf6eedb59485a11905add948715930661d3ce3a4544da02d",
+      "started_utc": "2026-09-29T15:26:28Z",
+      "config": {
+        "schema_version": 1,
+        "fixed_on": "2026-09-29",
+        "seed_policy": "Seeds and epsilon ratios fixed before candidate experiments. Pilot has three development and two held-out seeds per family/size. Held-out results require an explicit algorithm freeze.",
+        "families": [
+          "separated",
+          "few_crossings",
+          "dense_crossings",
+          "touching",
+          "overlap",
+          "tiny_gap",
+          "spikes",
+          "irregular"
+        ],
+        "development_seeds": [
+          1103,
+          2207,
+          3301
+        ],
+        "heldout_seeds": [
+          4409,
+          5501
+        ],
+        "epsilon_range_ratios": [
+          0.005,
+          0.02,
+          0.08
+        ],
+        "budget_strategy": "anchor_knots",
+        "budget_knot_ratio": 0.1,
+        "case_order": "alternate heldout and development seed groups, heldout first; family then alternating sizes",
+        "process_timeout_seconds": 60,
+        "timing_repetitions": 3,
+        "timing_min_batch_seconds": 0.003,
+        "timing_max_batch_repetitions": 16,
+        "contract_methods": [
+          "anchor",
+          "local",
+          "corridor",
+          "release"
+        ],
+        "budget_methods": [
+          "independent_lttb",
+          "uniform",
+          "union_lttb"
+        ],
+        "profiles": {
+          "smoke": {
+            "sizes": [
+              64
+            ],
+            "development_seeds": [
+              1103
+            ],
+            "heldout_seeds": [],
+            "epsilon_range_ratios": [
+              0.02
+            ],
+            "cumulative_timeout_seconds": 180
+          },
+          "pilot": {
+            "sizes": [
+              200,
+              2000
+            ],
+            "cumulative_timeout_seconds": 600
+          },
+          "full": {
+            "sizes": [
+              200,
+              2000,
+              10000
+            ],
+            "cumulative_timeout_seconds": 3600
+          },
+          "exact": {
+            "sizes": [
+              24,
+              48
+            ],
+            "case_count": 20,
+            "epsilon_range_ratios": [
+              0.02
+            ],
+            "cumulative_timeout_seconds": 600
+          }
+        },
+        "exact_cases": [
+          {
+            "family": "separated",
+            "n": 24,
+            "seed": 6101,
+            "partition": "development"
+          },
+          {
+            "family": "few_crossings",
+            "n": 24,
+            "seed": 6102,
+            "partition": "development"
+          },
+          {
+            "family": "dense_crossings",
+            "n": 24,
+            "seed": 6103,
+            "partition": "development"
+          },
+          {
+            "family": "touching",
+            "n": 24,
+            "seed": 6104,
+            "partition": "development"
+          },
+          {
+            "family": "overlap",
+            "n": 24,
+            "seed": 6105,
+            "partition": "development"
+          },
+          {
+            "family": "tiny_gap",
+            "n": 24,
+            "seed": 6106,
+            "partition": "development"
+          },
+          {
+            "family": "spikes",
+            "n": 24,
+            "seed": 6107,
+            "partition": "development"
+          },
+          {
+            "family": "irregular",
+            "n": 24,
+            "seed": 6108,
+            "partition": "development"
+          },
+          {
+            "family": "separated",
+            "n": 48,
+            "seed": 6109,
+            "partition": "development"
+          },
+          {
+            "family": "few_crossings",
+            "n": 48,
+            "seed": 6110,
+            "partition": "development"
+          },
+          {
+            "family": "dense_crossings",
+            "n": 48,
+            "seed": 6111,
+            "partition": "development"
+          },
+          {
+            "family": "touching",
+            "n": 48,
+            "seed": 6112,
+            "partition": "development"
+          },
+          {
+            "family": "overlap",
+            "n": 48,
+            "seed": 7101,
+            "partition": "heldout"
+          },
+          {
+            "family": "tiny_gap",
+            "n": 48,
+            "seed": 7102,
+            "partition": "heldout"
+          },
+          {
+            "family": "spikes",
+            "n": 48,
+            "seed": 7103,
+            "partition": "heldout"
+          },
+          {
+            "family": "irregular",
+            "n": 48,
+            "seed": 7104,
+            "partition": "heldout"
+          },
+          {
+            "family": "separated",
+            "n": 24,
+            "seed": 7105,
+            "partition": "heldout"
+          },
+          {
+            "family": "few_crossings",
+            "n": 24,
+            "seed": 7106,
+            "partition": "heldout"
+          },
+          {
+            "family": "dense_crossings",
+            "n": 24,
+            "seed": 7107,
+            "partition": "heldout"
+          },
+          {
+            "family": "touching",
+            "n": 24,
+            "seed": 7108,
+            "partition": "heldout"
+          }
+        ]
+      },
+      "elapsed_seconds": 600.514697799983,
+      "complete": false,
+      "rows": 1680,
+      "completed_utc": "2026-09-29T15:36:29Z"
+    },
+    "methods": [
+      {
+        "table": "budget",
+        "method": "anchor",
+        "attempted_or_scheduled": 240,
+        "valid": 148,
+        "invalid": 0,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 148,
+        "budget_and_contract_valid": 148,
+        "relation_valid": 148,
+        "relation_invalid": 0,
+        "median_knot_count": 180.0,
+        "median_vertex_count": 360.0,
+        "median_algorithm_seconds_median": 0.014231649984139949,
+        "median_audit_seconds": 0.027936300000874326,
+        "median_peak_python_allocation_bytes": 50109.5,
+        "median_max_error_a": 0.048333205276005986,
+        "median_max_error_b": 0.04859196565858635,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 0.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "budget",
+        "method": "corridor",
+        "attempted_or_scheduled": 240,
+        "valid": 148,
+        "invalid": 0,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 148,
+        "budget_and_contract_valid": 148,
+        "relation_valid": 148,
+        "relation_invalid": 0,
+        "median_knot_count": 180.0,
+        "median_vertex_count": 360.0,
+        "median_algorithm_seconds_median": 0.07583389998762868,
+        "median_audit_seconds": 0.02191709997714497,
+        "median_peak_python_allocation_bytes": 251672.5,
+        "median_max_error_a": 0.04905729157311357,
+        "median_max_error_b": 0.04898357247544734,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 0.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "budget",
+        "method": "independent_lttb",
+        "attempted_or_scheduled": 240,
+        "valid": 6,
+        "invalid": 142,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 148,
+        "budget_and_contract_valid": 6,
+        "relation_valid": 38,
+        "relation_invalid": 110,
+        "median_knot_count": 181,
+        "median_vertex_count": 360.0,
+        "median_algorithm_seconds_median": 0.003121749992715195,
+        "median_audit_seconds": 0.03072945002350025,
+        "median_peak_python_allocation_bytes": 9958.5,
+        "median_max_error_a": 0.12934862358690163,
+        "median_max_error_b": 0.11291971980416249,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 2.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "budget",
+        "method": "local",
+        "attempted_or_scheduled": 240,
+        "valid": 148,
+        "invalid": 0,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 89,
+        "budget_and_contract_valid": 89,
+        "relation_valid": 148,
+        "relation_invalid": 0,
+        "median_knot_count": 180.0,
+        "median_vertex_count": 360.0,
+        "median_algorithm_seconds_median": 0.0297860000282526,
+        "median_audit_seconds": 0.021010149997891858,
+        "median_peak_python_allocation_bytes": 199073.0,
+        "median_max_error_a": 0.04873097347452071,
+        "median_max_error_b": 0.04858168064237522,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 0.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "budget",
+        "method": "release",
+        "attempted_or_scheduled": 240,
+        "valid": 147,
+        "invalid": 0,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 1,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 147,
+        "budget_and_contract_valid": 147,
+        "relation_valid": 147,
+        "relation_invalid": 0,
+        "median_knot_count": 179,
+        "median_vertex_count": 358,
+        "median_algorithm_seconds_median": 0.016199400008190423,
+        "median_audit_seconds": 0.025050099997315556,
+        "median_peak_python_allocation_bytes": 190941,
+        "median_max_error_a": 0.048765694975367445,
+        "median_max_error_b": 0.048804274071273704,
+        "median_invented_event_count": 0,
+        "median_lost_event_count": 0,
+        "median_moved_event_count": 0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "budget",
+        "method": "uniform",
+        "attempted_or_scheduled": 240,
+        "valid": 6,
+        "invalid": 142,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 148,
+        "budget_and_contract_valid": 6,
+        "relation_valid": 40,
+        "relation_invalid": 108,
+        "median_knot_count": 180.0,
+        "median_vertex_count": 360.0,
+        "median_algorithm_seconds_median": 1.9543751477613114e-05,
+        "median_audit_seconds": 0.025312099984148517,
+        "median_peak_python_allocation_bytes": 9621.0,
+        "median_max_error_a": 0.16604043989691813,
+        "median_max_error_b": 0.1454477463793044,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 2.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "budget",
+        "method": "union_lttb",
+        "attempted_or_scheduled": 240,
+        "valid": 0,
+        "invalid": 148,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 148,
+        "budget_and_contract_valid": 0,
+        "relation_valid": 31,
+        "relation_invalid": 117,
+        "median_knot_count": 96.0,
+        "median_vertex_count": 192.0,
+        "median_algorithm_seconds_median": 0.0016339499998139217,
+        "median_audit_seconds": 0.02657905002706684,
+        "median_peak_python_allocation_bytes": 29592.0,
+        "median_max_error_a": 0.17769425716428952,
+        "median_max_error_b": 0.16745461719164179,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 2.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "contract",
+        "method": "anchor",
+        "attempted_or_scheduled": 240,
+        "valid": 148,
+        "invalid": 0,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 148,
+        "budget_and_contract_valid": 148,
+        "relation_valid": 148,
+        "relation_invalid": 0,
+        "median_knot_count": 180.0,
+        "median_vertex_count": 360.0,
+        "median_algorithm_seconds_median": 0.014231649984139949,
+        "median_audit_seconds": 0.027936300000874326,
+        "median_peak_python_allocation_bytes": 50109.5,
+        "median_max_error_a": 0.048333205276005986,
+        "median_max_error_b": 0.04859196565858635,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 0.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "contract",
+        "method": "corridor",
+        "attempted_or_scheduled": 240,
+        "valid": 148,
+        "invalid": 0,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 148,
+        "budget_and_contract_valid": 148,
+        "relation_valid": 148,
+        "relation_invalid": 0,
+        "median_knot_count": 180.0,
+        "median_vertex_count": 360.0,
+        "median_algorithm_seconds_median": 0.07583389998762868,
+        "median_audit_seconds": 0.02191709997714497,
+        "median_peak_python_allocation_bytes": 251672.5,
+        "median_max_error_a": 0.04905729157311357,
+        "median_max_error_b": 0.04898357247544734,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 0.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "contract",
+        "method": "local",
+        "attempted_or_scheduled": 240,
+        "valid": 148,
+        "invalid": 0,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 0,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 89,
+        "budget_and_contract_valid": 89,
+        "relation_valid": 148,
+        "relation_invalid": 0,
+        "median_knot_count": 180.0,
+        "median_vertex_count": 360.0,
+        "median_algorithm_seconds_median": 0.0297860000282526,
+        "median_audit_seconds": 0.021010149997891858,
+        "median_peak_python_allocation_bytes": 199073.0,
+        "median_max_error_a": 0.04873097347452071,
+        "median_max_error_b": 0.04858168064237522,
+        "median_invented_event_count": 0.0,
+        "median_lost_event_count": 0.0,
+        "median_moved_event_count": 0.0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      },
+      {
+        "table": "contract",
+        "method": "release",
+        "attempted_or_scheduled": 240,
+        "valid": 147,
+        "invalid": 0,
+        "unknown": 0,
+        "error": 0,
+        "timeout": 1,
+        "not_run_worker_timeout": 0,
+        "not_run_budget": 92,
+        "budget_met": 147,
+        "budget_and_contract_valid": 147,
+        "relation_valid": 147,
+        "relation_invalid": 0,
+        "median_knot_count": 179,
+        "median_vertex_count": 358,
+        "median_algorithm_seconds_median": 0.016199400008190423,
+        "median_audit_seconds": 0.025050099997315556,
+        "median_peak_python_allocation_bytes": 190941,
+        "median_max_error_a": 0.048765694975367445,
+        "median_max_error_b": 0.048804274071273704,
+        "median_invented_event_count": 0,
+        "median_lost_event_count": 0,
+        "median_moved_event_count": 0,
+        "exact_matched_cases": 0,
+        "mean_extra_knots_vs_exact": null
+      }
+    ],
+    "aggregation_note": "Medians use measured rows (including invalid results); statuses and unexecuted jobs are retained. Contract outputs are projected into the budget table without extra execution; budget_met flags any overrun. Compare methods on matched valid cases; unequal completion counts are not paired evidence."
+  }
+}

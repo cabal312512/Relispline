@@ -1,11 +1,13 @@
 # Evidence index
 
+Start with the [research history](../docs/research-history.md) for the five original software studies and their failed approaches. The [protocol index](protocols/README.md) exposes the historical experimental design without downloading the archive. Version 0.5.1 expands this public collection and the representative checks; it does not introduce new numerical methods or new evaluation cohorts.
+
 The main repository presents one current implementation. The [v0.5.0 Release](https://github.com/cabal312512/Relispline/releases/tag/v0.5.0) carries one curated `relispline-0.5.0-evidence.tar.xz` with detailed outcomes and reconstructible source. `evidence-manifest.json` records its size, SHA256 and inventories. It contains no old installers, environment trees, original task prompts or private conversations.
 
 | Question | Repository summary | Archive records and code |
 |---|---|---|
-| Visual sampling vs strict relation/error contracts | Integrated experiment report | `results/pilot`, `results/exact-*`; v0.1.0 source; upstream LTTB check and licensed JS |
-| Exact common-grid sweep and restricted windows | Methods and historical experiment section | `results/phase2`, `protocols/phase2`; v0.2.0 source |
+| Visual sampling vs strict relation/error contracts | [Strict-pair pilot](results/strict-pair.json), integrated experiment report | `results/pilot`, `results/exact-*`; v0.1.0 source; upstream LTTB check and licensed JS |
+| Exact common-grid sweep and restricted windows | [Common-grid summary](results/common-grid.json), methods | `results/phase2`, `protocols/phase2`; v0.2.0 source |
 | Ordered overlapping event windows | `results/events.json` | `results/phase3/final`, screening/protocol/deviation records; v0.3.0 source |
 | Independent-grid point objective, CBS and witnesses | `results/points.json` | `results/phase4/final`, `scale`, development and profile revisions; v0.4.0 and point freezes |
 | Fixed-index re-encoding | `results/bytes.json`, encoding-only table | `results/phase5/reencoded04`; historical point outputs unchanged |

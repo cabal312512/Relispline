@@ -1,0 +1,62 @@
+{
+  "scope": "Protocols copied unchanged from the existing public v0.5.0 evidence archive.",
+  "release_tag": "v0.5.0",
+  "archive_sha256": "5e8e08f2a0d5289030760395e9099af1e8b78539ce32f4afb334f7145c228fe4",
+  "files": [
+    {
+      "path": "protocols/initial.json",
+      "archive_path": "protocols/initial.json",
+      "sha256": "f4b20f1e6c97ff135db221d17fdab1bcb00bbb5c18e9688fb369568e99b61b92"
+    },
+    {
+      "path": "protocols/phase2/config.json",
+      "archive_path": "protocols/phase2/config.json",
+      "sha256": "6aba53473e635c36fce2c3db6c99464b39fae2fdd4f39e8e7ec8dbef6026d50b"
+    },
+    {
+      "path": "protocols/phase3/config.json",
+      "archive_path": "protocols/phase3/config.json",
+      "sha256": "da421650d4ddb468a0b3965b8a147db09e0b8e6b34da64d676b2b8a5f0e5c0d6"
+    },
+    {
+      "path": "protocols/phase3/final_protocol.json",
+      "archive_path": "protocols/phase3/final_protocol.json",
+      "sha256": "dabfdd7ef8fce946bac0c66322c57f32c679bf37644f2f31b56f6f6f38280957"
+    },
+    {
+      "path": "protocols/phase3/screening_protocol.json",
+      "archive_path": "protocols/phase3/screening_protocol.json",
+      "sha256": "0be2b47a29f22a5719d45f5236fa8ab235433ee46442a80fc564b9b78a348276"
+    },
+    {
+      "path": "protocols/phase4/config.json",
+      "archive_path": "protocols/phase4/config.json",
+      "sha256": "dc43f83aee336e54c2bd3b68aa54a5cbeca27cbcb8716c9f9067ed5c31a48e00"
+    },
+    {
+      "path": "protocols/phase4/data_protocol.json",
+      "archive_path": "protocols/phase4/data_protocol.json",
+      "sha256": "290d78879f49e3e8e426bcd4bb661d42ebc81e75d33b7dbaa1d0506c792fea4d"
+    },
+    {
+      "path": "protocols/phase4/final_protocol.json",
+      "archive_path": "protocols/phase4/final_protocol.json",
+      "sha256": "5bb6c5580ca40e001e88237705629638a2631b83684648140996614d1dc03145"
+    },
+    {
+      "path": "protocols/phase5/config.json",
+      "archive_path": "protocols/phase5/config.json",
+      "sha256": "76adf319fbe9c0f310411ebac34746cb644dfa7a672dd11a47ed790a7a607f1a"
+    },
+    {
+      "path": "protocols/phase5/data_protocol.json",
+      "archive_path": "protocols/phase5/data_protocol.json",
+      "sha256": "fb4e4efa9d95c96631ffb076af71ba354c2f0557c522bedd593d9e6cc5684930"
+    },
+    {
+      "path": "protocols/phase5/final_protocol.json",
+      "archive_path": "protocols/phase5/final_protocol.json",
+      "sha256": "bb7c692e694e7eb2b5e51e07dd69c2caeda9484f6ae6bddf3971c94f78ee44d5"
+    }
+  ]
+}
