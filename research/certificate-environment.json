@@ -1,0 +1,23 @@
+{
+  "python": "3.12.14 (main, Sep 24 2026, 17:57:31) [MSC v.1944 64 bit (AMD64)]",
+  "cpu": {
+    "Name": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "NumberOfCores": 14,
+    "NumberOfLogicalProcessors": 20
+  },
+  "memory_kib": {
+    "TotalVisibleMemorySize": 24883064,
+    "FreePhysicalMemory": 12489860
+  },
+  "budget": {
+    "wall_seconds": 86400,
+    "numeric_worker_seconds": 43200,
+    "final_reserved_seconds": 12960,
+    "single_worker": true,
+    "process_wall_cap_seconds": 600,
+    "memory_cap_bytes": 2147483648
+  },
+  "client_date": "2026-10-05",
+  "timezone": "Asia/Shanghai",
+  "scope": "Original research environment and resource limits; not the environment of publication adapter tests"
+}

@@ -18,5 +18,13 @@ def main():
         assert 'Relispline' in page and 'data:image/svg+xml;base64,' in page
     cli=subprocess.run([sys.executable,'-I','-m','relispline','--help'],capture_output=True,text=True)
     assert cli.returncode==0 and 'compress-bytes' in cli.stdout
+    from relispline.certificates import certify_vertices,compress_certified,decode_certified
+    from relispline.certificates.audit import audit
+    from relispline.certificates.api import _data
+    cert=certify_vertices(x,ys,epsilon=0,core_budget=5)
+    assert cert['point_lower_bound']==4
+    coded,detail=compress_certified(x,ys,epsilon=0,core_budget=5)
+    assert audit(_data(x,ys,0),decode_certified(coded),metrics=False)['valid']
+    assert detail['delivered_bytes']<=detail['baseline_bytes']
     print(json.dumps({'passed':True,'version':relispline.__version__,'package_path':str(Path(relispline.__file__).resolve()),'decoded_audit':True,'cli':True,'packaged_assets':True}))
 if __name__=='__main__':main()

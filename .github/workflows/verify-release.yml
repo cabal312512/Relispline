@@ -14,12 +14,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install '.[dev]'
+      - run: python -m pip install '.[dev,certificates]'
       - run: python research/check_public_tree.py
       - run: python research/verify_history.py
       - run: python -m pytest
       - run: python research/reproduce.py --out out/representative.json
       - run: python research/summarize.py --out out/tables
+      - run: python research/certificate_results.py --out out/certificate-tables
+      - run: python research/reproduce_certificates.py --out out/certificate-checks.json
   release:
     if: github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Release Relispline ')
     needs: verify
@@ -73,13 +75,15 @@ jobs:
         run: |
           mkdir -p install-check
           python -m venv install-check/wheel
-          install-check/wheel/bin/python -m pip install dist/*.whl
+          install-check/wheel/bin/python -m pip install 'fpzip==1.2.5' 'zstandard==0.25.0' dist/*.whl
           (cd install-check && wheel/bin/python -I ../tagged-source/research/installed_check.py)
           python -m venv install-check/sdist
-          install-check/sdist/bin/python -m pip install dist/*.tar.gz
+          install-check/sdist/bin/python -m pip install 'fpzip==1.2.5' 'zstandard==0.25.0' dist/*.tar.gz
           (cd install-check && sdist/bin/python -I ../tagged-source/research/installed_check.py)
       - name: Retrieve and verify the curated research archive
-        run: python research/prepare_release.py
+        run: |
+          python research/prepare_release.py
+          python research/prepare_certificate_release.py
       - name: Check artifacts and assemble the public research collection
         run: |
           python - <<'PY'
@@ -92,7 +96,7 @@ jobs:
               with tarfile.open(p) as t:
                   assert not any('/.venv/' in n or 'CrossGuard_phase' in n or '/evidence/' in n or '/dcc_' in n or '/paper/' in n or n.endswith(('.pdf','.tex','.bib')) for n in t.getnames())
           collection=f'dist/relispline-{os.environ["RELEASE_VERSION"]}-public-research.zip'
-          subprocess.run(['git','archive','--format=zip',f'--output={collection}',os.environ['RELEASE_TAG'],'README.md','LICENSE','NOTICE.md','requirements-lock.txt','docs','research','examples','tests/fixtures'],check=True)
+          subprocess.run(['git','archive','--format=zip',f'--output={collection}',os.environ['RELEASE_TAG'],'README.md','LICENSE','NOTICE.md','requirements-lock.txt','docs','research','examples','tests'],check=True)
           with zipfile.ZipFile(collection) as z:
               assert not any('/dcc_' in n or '/paper/' in n or n.endswith(('.pdf','.tex','.bib')) for n in z.namelist())
           rows=[f'{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}' for p in sorted(Path('dist').iterdir()) if p.is_file()]

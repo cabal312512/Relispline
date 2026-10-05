@@ -1,6 +1,6 @@
 # Evidence index
 
-Start with the [research history](../docs/research-history.md) for the five original software studies and their failed approaches. The [protocol index](protocols/README.md) exposes the historical experimental design without downloading the archive. Version 0.5.1 expands this public collection and the representative checks; it does not introduce new numerical methods or new evaluation cohorts.
+Start with the [research history](../docs/research-history.md) for the five original software studies and their failed approaches. The [protocol index](protocols/README.md) exposes the historical experimental design without downloading the archive. Version 0.6.0 additionally ships the portable [certificate engine](../docs/certificates.md) and the later studies' saved evidence. This publication runs only representative/regression checks; it does not create a new evaluation cohort.
 
 The main repository presents one current implementation. The [v0.5.0 Release](https://github.com/cabal312512/Relispline/releases/tag/v0.5.0) carries one curated `relispline-0.5.0-evidence.tar.xz` with detailed outcomes and reconstructible source. `evidence-manifest.json` records its size, SHA256 and inventories. It contains no old installers, environment trees, original task prompts or private conversations.
 
@@ -22,3 +22,7 @@ The main repository presents one current implementation. The [v0.5.0 Release](ht
 The archive excludes duplicated final-row checkpoints/spec wrappers, routine launcher logs, private-path-bearing binary profiler dumps (text summaries are retained), browser state/screenshots, obsolete report renderings and repeated distribution snapshots. Failure and unknown records, both numerical freezes around the stop repair, and complete formal rows are retained. The full pre-publication local workspace remains separately backed up and is not a public artifact.
 
 See [reproduction instructions](../docs/reproduction.md) for aggregate regeneration, raw-row equality checks, source restoration and fresh representative runs. All public table/figure generation scripts use stored observations; no favorable-run selection is performed.
+
+## Certificate collection
+
+The separate `relispline-0.6.0-certificate-evidence.tar.xz` supplies the later file-cost, certificate development/validation and same-data interruption revision. [Its manifest](certificate-evidence-manifest.json) pins the attachment; [source correspondence](certificate-source-map.json) identifies publication adaptations. Compact [file-cost](results/file-cost.json), [original certificate](results/certificates-r0.json) and [r0/r1](results/interruption-r1.json) summaries link to the raw collection. Use `certificate_results.py` for tables and `reproduce_certificates.py` for fresh small checks. The original five-study archive remains separate and byte-identical.

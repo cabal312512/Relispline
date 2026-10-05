@@ -1,5 +1,7 @@
 # Reproduction
 
+For the 0.6.0 necessary-point implementation and the later evidence collection, use the separate [certificate reproduction guide](certificates.md). The commands below cover the original five-study collection. Legacy numerical routines retain their behavior; certificate methods have their own source correspondence and saved code rounds.
+
 Two paths are deliberately separate. Regenerating a historical table does not rerun an algorithm. A fresh representative check is a new execution, not a replacement timing for the frozen queue. Use Python from a project-local virtual environment as in the README.
 
 ## 1. Regenerate saved tables and figures

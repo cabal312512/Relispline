@@ -4,7 +4,7 @@ The research investigates three different questions: what a representation permi
 
 Public Relispline 0.5.0 renames the earlier CrossGuard implementation and updates packaging, documentation and the icon. Numerical methods and historical measurements are frozen. Archived source snapshots map measurements to the code that produced them; publication regression results are separate from historical timing. No old experiment is presented as having been rerun under the new name.
 
-Version 0.5.1 adds the [research history](research-history.md), protocol access and reproduction checks. All numerical results on this page are the historical five-study evidence; no later unpublished evaluation is included.
+Version 0.5.1 adds the [research history](research-history.md), protocol access and reproduction checks. The tables below remain the historical five-study evidence. Later file-cost and certificate records, with r0/r1 explicitly separated, are indexed in [the certificate guide](certificates.md).
 
 ## Data, protocols and measurement
 

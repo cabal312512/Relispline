@@ -1,0 +1,11 @@
+colorama==0.4.6
+fpzip==1.2.5
+iniconfig==2.3.0
+numpy==2.5.3
+packaging==26.3
+pluggy==1.6.0
+psutil==7.2.2
+pygments==2.21.0
+pytest==9.1.1
+zfpy==1.0.1
+zstandard==0.25.0

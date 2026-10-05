@@ -1,0 +1,419 @@
+{
+  "purpose": "First-release transfer only; archive bytes are independently pinned. Chunks are not part of the checkout. After release use the permanent attachment.",
+  "chunks": [
+    {
+      "index": 0,
+      "bytes": 262144,
+      "sha256": "0c6fcd0e80529fc13527526b003e12f3c94082c7a20f1e2f424b9e5959d28680",
+      "git_sha": "50c17f348e3625dcd3b459a7dca16aaaa0eeb309"
+    },
+    {
+      "index": 1,
+      "bytes": 262144,
+      "sha256": "2b22ef2273dfdf06292f9611b2e27005ec6c9d57fa2a10ab9e2d0c6e73357c72",
+      "git_sha": "bfc32ee337c26297c0f0085927e92e40d92aa14a"
+    },
+    {
+      "index": 2,
+      "bytes": 262144,
+      "sha256": "22408c0ab2a875377c66e0bb61ff4a5c42996b801784184b1f440d913b9f31ea",
+      "git_sha": "ab51a349c69731b14d751abddc58bc7f2ccf6156"
+    },
+    {
+      "index": 3,
+      "bytes": 262144,
+      "sha256": "bd43e786fe2baf2efe772bf40724796d9d47bd153f1e1f24be46034da99547cf",
+      "git_sha": "2b902e2af6ec04230c58a9ff65b49eb972bf9f40"
+    },
+    {
+      "index": 4,
+      "bytes": 262144,
+      "sha256": "b471397576c400f95ca673fde053116b082db194a21a7785362b2aba2dfcdc1e",
+      "git_sha": "16f741f9ae008d200b46e00158dd4c846ace9142"
+    },
+    {
+      "index": 5,
+      "bytes": 262144,
+      "sha256": "3fff08d3da79d5090be4c913fc8899f521bff622adea9b6e44a727c98c29346b",
+      "git_sha": "67ecc1b3494d188ab7bff9a1a69bdd47c366c27b"
+    },
+    {
+      "index": 6,
+      "bytes": 262144,
+      "sha256": "c61a7ae771169d3cdd6e84b48acb9000a7abe77257cdd73260e793cd12521cca",
+      "git_sha": "7461df8b897bf1f700aa3ecc4a3c08fa7ecb3b48"
+    },
+    {
+      "index": 7,
+      "bytes": 262144,
+      "sha256": "3cb8f66b492f605575d278e2f1b5419d3fdfbb7c5c5645068aca97e782aab2f6",
+      "git_sha": "921f277bce7af6471398017435ffa84124527242"
+    },
+    {
+      "index": 8,
+      "bytes": 262144,
+      "sha256": "b43b6ebd8bc1c6d0e1872e1c3f1c050e6f912eb9d031e3e218362a27145a7c56",
+      "git_sha": "a45749e8c9cfdd6ba5b76b547318abb332ab0cd7"
+    },
+    {
+      "index": 9,
+      "bytes": 262144,
+      "sha256": "42246b45df9146053838d58af1cd2f8120d1840387432ddfa50d9d71d22a56e2",
+      "git_sha": "8c67b5665506f2362fe388d1e0f58278f0d8cb4a"
+    },
+    {
+      "index": 10,
+      "bytes": 262144,
+      "sha256": "79e945a065949ceda9ead89dcb3cbebc52aadba9804ee8c047393d8d2b149ffe",
+      "git_sha": "fd5fedb45bcf28590ca32bda08934b41e80f4ea4"
+    },
+    {
+      "index": 11,
+      "bytes": 262144,
+      "sha256": "5999616ae6a65df6989e4b6d02b73ab7f6290c5b0f3a1ce93e887cd5357ce688",
+      "git_sha": "6a9e269d9c07807e2cc23a55ac67ae5b1360a0b0"
+    },
+    {
+      "index": 12,
+      "bytes": 262144,
+      "sha256": "35da86c72959dbb4dfb0a88c36525a7ad269aa54b4100b8b2579e14a1c5c5062",
+      "git_sha": "7a368b9820abca443a377e3f56272ff5cc79666b"
+    },
+    {
+      "index": 13,
+      "bytes": 262144,
+      "sha256": "8873bce0b977e1bef0ceadb0b7b708308fc72156b4668eca39896ea716f9da1d",
+      "git_sha": "ef56daa0fae7451c25ec0f01460edbd1ee3bcfe7"
+    },
+    {
+      "index": 14,
+      "bytes": 262144,
+      "sha256": "397e44014c84ba2151b493a8a7481ec6d7c79ab7a4e42cd228743d9048eda525",
+      "git_sha": "9d9753d9bd86b7f453b2d03ad694f8609a31371f"
+    },
+    {
+      "index": 15,
+      "bytes": 262144,
+      "sha256": "334cbbfde2a0b9ba4f2f67490e0b9ac7e5f53fce93fd31d7ccd7e1631c05ee1b",
+      "git_sha": "11807a77ca77d39a27132e0c0b684359c545da7b"
+    },
+    {
+      "index": 16,
+      "bytes": 262144,
+      "sha256": "053073d1416f06b43efc7435cf2b2ba45ed9889ee2d7904085230c832a49893e",
+      "git_sha": "e91b97e7a58bd5e384697d1c6b8056a9515edc1c"
+    },
+    {
+      "index": 17,
+      "bytes": 262144,
+      "sha256": "ee42c7ae40dd3286856fc3bc6480ca6b96acd81654eed424bd3dfc2d88e0312a",
+      "git_sha": "a96a344e05015f293e44862e88091220bd9a88fa"
+    },
+    {
+      "index": 18,
+      "bytes": 262144,
+      "sha256": "d1e8fd930fe6ae417a61a54e4837f5c8bf07f591268ae878d782cb83a8881791",
+      "git_sha": "dd9e985e978fdb8fed29df41c4a994088fe3d5f0"
+    },
+    {
+      "index": 19,
+      "bytes": 262144,
+      "sha256": "06c9a5c44921f3e0406604fea402cb86e93dd3a8c55849db40c674c7fcd97d45",
+      "git_sha": "d2fece72514394ab14ff9451478f13b2cbbfebc6"
+    },
+    {
+      "index": 20,
+      "bytes": 262144,
+      "sha256": "4e055abea74a5d7471450064ede8934a44b4d5dcc0bdc289c8f0df1c782f762a",
+      "git_sha": "400d268a7013a80f6d854e5af90acf49b1cba02f"
+    },
+    {
+      "index": 21,
+      "bytes": 262144,
+      "sha256": "a73d3aeda2fe2e02c891b75ad532875d4dcce6fbbc0e569d7323cabf7ba7660e",
+      "git_sha": "07563c70013172f83be6f8073b5fed06b8af3255"
+    },
+    {
+      "index": 22,
+      "bytes": 262144,
+      "sha256": "abf6ae62e5d3a8e7c07d15c006d3c1d0aef14541f02eb6baea6e076b9ee8f8ee",
+      "git_sha": "d7ec5b9de0404f7c90a3ada9dd1686d3bd057f0b"
+    },
+    {
+      "index": 23,
+      "bytes": 262144,
+      "sha256": "c61c2882bc7d98eff0be0c2a0deb53025cf3c385169652f6e26345a591c80178",
+      "git_sha": "eb307773827c3a6e07ae598c8e325ee53846469a"
+    },
+    {
+      "index": 24,
+      "bytes": 262144,
+      "sha256": "8b06317bcb1baf66e485c18b87f8245f54661660c36a9d1d3f0742aa882ba0b4",
+      "git_sha": "23d624923d2961ad94823b8a7ec5ae7f39a55a07"
+    },
+    {
+      "index": 25,
+      "bytes": 262144,
+      "sha256": "92d4ea458749ec24f6d68fb1d0db560ec8f5f09103a15ac1482096f1d52af2cc",
+      "git_sha": "a45c9e3bfe795e2fe92b578f8f735ac882575729"
+    },
+    {
+      "index": 26,
+      "bytes": 262144,
+      "sha256": "76527c542ee07763bf6d31f6692c719ea563d7fe3788f312ea39dffc69cbb9b0",
+      "git_sha": "83c03dff5d362ce9b7020bfe7d71baedf8530d53"
+    },
+    {
+      "index": 27,
+      "bytes": 262144,
+      "sha256": "dccf8e386abf422b064758f3d6d31dce6b1b0f91b998504597eb5bebc69c4685",
+      "git_sha": "9b23f83be49d82ff8687666fa34eb464e9bd67c2"
+    },
+    {
+      "index": 28,
+      "bytes": 262144,
+      "sha256": "73e7678607d45f4ebb20451dd53ce3ca4812aa3f8505313773be6bc6fd1cc854",
+      "git_sha": "7d57a97b5224f629ac865510086a7c54408e531e"
+    },
+    {
+      "index": 29,
+      "bytes": 262144,
+      "sha256": "c6241710b81b7679df3cda7c0e12046f75f429dd69272f8b931625b09eef0ba1",
+      "git_sha": "4f008cdfbc4fafd3648390e2da650024c30a4753"
+    },
+    {
+      "index": 30,
+      "bytes": 262144,
+      "sha256": "f2d0b55181a40ce3d9e3804459617e8cb2e336e41a971ce210838f4e66ac489f",
+      "git_sha": "36bd98448f655632729037cd6c6af14bebabad27"
+    },
+    {
+      "index": 31,
+      "bytes": 262144,
+      "sha256": "f4aad954ec8f2b996828ad1b973f70eb463283cc04c110d64bd9f845c482621c",
+      "git_sha": "705919184089efe4711f561d835db6188dbc2528"
+    },
+    {
+      "index": 32,
+      "bytes": 262144,
+      "sha256": "7a694d518202c8a62906a9a8c52dfe0290b2ce2381d0ba9ca5e2fa26cd85768a",
+      "git_sha": "4f5cef238c957501d4b0943d081750dd939bcefe"
+    },
+    {
+      "index": 33,
+      "bytes": 262144,
+      "sha256": "e742f36d75ff2d313e053f14023bf2f0cfccfa8255c5d95a8486e4e9bcf69fff",
+      "git_sha": "1a3530d5cc4347b5f54de28713a0d615ce1e8073"
+    },
+    {
+      "index": 34,
+      "bytes": 262144,
+      "sha256": "d6f790c335db39965414885ed203cd97cabd2328b388a452a2648fd87482a44a",
+      "git_sha": "c3bf6766fc5e2fa8e0c193820a7de27c291eae18"
+    },
+    {
+      "index": 35,
+      "bytes": 262144,
+      "sha256": "c79ee3f7219b1363b03b91a7e23080940cc3d85c141c28c5d351313ccd990355",
+      "git_sha": "303795f453544e786aea460b28141135e224c898"
+    },
+    {
+      "index": 36,
+      "bytes": 262144,
+      "sha256": "db6aa316efa5ddd406e46097d75cdd086555e30d010b6b946f03860488ce3eae",
+      "git_sha": "8847c7fffdbe555e12335cc57360121d4fbddcbe"
+    },
+    {
+      "index": 37,
+      "bytes": 262144,
+      "sha256": "d5890cd3ad0eb586f3df0b9406cf14d995e2c5745d538eab55e34c3386c8f3df",
+      "git_sha": "4bd05aed01b05b666f5b2df674620f4486d00174"
+    },
+    {
+      "index": 38,
+      "bytes": 262144,
+      "sha256": "356abcec9b668cabdf64b50dac79fc1104939ff97bd7f450157db9de17136632",
+      "git_sha": "9aae45bb2907f398a72eee64ca9b7db59db32dd5"
+    },
+    {
+      "index": 39,
+      "bytes": 262144,
+      "sha256": "d7a32b4752855a283f8ceb513e04e00109be69d3a3eeb58ad1205b8421c89a29",
+      "git_sha": "863b5f502583a610dbc158e1005472eb94a960dc"
+    },
+    {
+      "index": 40,
+      "bytes": 262144,
+      "sha256": "c22e279642d700cfac79021b066c46d9e62a394a0224d3e41ff6a49a92eef3b3",
+      "git_sha": "f4cf66f8605a503c9696084ba98cdb9c16b705c1"
+    },
+    {
+      "index": 41,
+      "bytes": 262144,
+      "sha256": "e741b234cd42967f6c98aacaedf0b1f49f7f10ca5ec20a126c451f6713021ea4",
+      "git_sha": "3fdf874bd38f104d9f2a44f8a4e5d60aca892ba6"
+    },
+    {
+      "index": 42,
+      "bytes": 262144,
+      "sha256": "d0bdc7e55e23b787d52a3ae7bc90bf70e0a7197fca32e1ef25b6d475c5a9e340",
+      "git_sha": "b1508be4f8fb73d5e4d71f620d434c840af43e49"
+    },
+    {
+      "index": 43,
+      "bytes": 262144,
+      "sha256": "e246d6dea012675c21c2c54bcd1f56d53284c6639eb6830b23164d9952274e0f",
+      "git_sha": "a54d330ee9934bba75a8c33c990f226a8bfae4f0"
+    },
+    {
+      "index": 44,
+      "bytes": 262144,
+      "sha256": "6c909ab4a00edba1e867290d7a969fe15951b1b2a66c7776a147578b84b25538",
+      "git_sha": "37291e926915449f5467beb57d7c1ca23223510e"
+    },
+    {
+      "index": 45,
+      "bytes": 262144,
+      "sha256": "bcc8eaea44e558a4eb1a50f73e20355379ab543dbfe15b00a0abb09f798dc8a0",
+      "git_sha": "629198dcf062906ec370defd85b6284b56b4561f"
+    },
+    {
+      "index": 46,
+      "bytes": 262144,
+      "sha256": "d1c2b6072ec43018dd457f0c4ae6c4fb0147cce9e38cdb1f9acf41c2a0e81250",
+      "git_sha": "043d3602151228f070b0f7105265efc25241338d"
+    },
+    {
+      "index": 47,
+      "bytes": 262144,
+      "sha256": "107498c624ea4fc7c56b15c6ea7fa395d7a853228728b220fac6c0d1e4e89156",
+      "git_sha": "e5f89fadc322ca995994d79047aeb581145c00c9"
+    },
+    {
+      "index": 48,
+      "bytes": 262144,
+      "sha256": "f4637c430c346b18730158f4a04fb387f11c3aa051ae05b969331a2410b30e07",
+      "git_sha": "9da23180f89fceb13a7487574218f9b62e42617f"
+    },
+    {
+      "index": 49,
+      "bytes": 262144,
+      "sha256": "ab19dce0b5f1dbae91f8878fbb72a5eb57da57197de5bff030da3c8aefbab568",
+      "git_sha": "c9b37137079aee6cfcd630a0d2bef6984bacc635"
+    },
+    {
+      "index": 50,
+      "bytes": 262144,
+      "sha256": "5cc67aaeb175eddc436bcccd50f78568a77b85df8d47dd6da9e4cccbb8d93351",
+      "git_sha": "f1a7debf2a38cf6218f20a632203088c1a64bd21"
+    },
+    {
+      "index": 51,
+      "bytes": 262144,
+      "sha256": "8e48c26dfad80fa7e83d20572dcbba7c115f33e6328b19fadaa90685bcc5b929",
+      "git_sha": "c7ea578e33dc7617ccf9ec19c96cb3b09ac8b123"
+    },
+    {
+      "index": 52,
+      "bytes": 262144,
+      "sha256": "3420c2d83c27198b6d3173ebe82bd27efcf430821dcd8cc4d87506354e7a392e",
+      "git_sha": "4a19e15466a8ad02994b2a20485b5826b8005256"
+    },
+    {
+      "index": 53,
+      "bytes": 262144,
+      "sha256": "81e53aca19589bc3ba5ed6de08591142a3b4a0b26ea860346407a469046e8d3b",
+      "git_sha": "ac6832897ac1cd2aa65e18286f413b3a129b1b95"
+    },
+    {
+      "index": 54,
+      "bytes": 262144,
+      "sha256": "5357eea518ccc2fc189918356e6d85404d43f134a2f842acc1a3f8b39bc59a39",
+      "git_sha": "364ad8bcdb0ebbdc06e209f19434ed78593bbeda"
+    },
+    {
+      "index": 55,
+      "bytes": 262144,
+      "sha256": "345670c4da0a3d6d9e47b171e5adc73914143838780c0cf1f71454d1cce2f138",
+      "git_sha": "9835bc9d6bc42cb7c6c48804730273c682e81655"
+    },
+    {
+      "index": 56,
+      "bytes": 262144,
+      "sha256": "e340e5c55d872116d0c51ca06715a2f69fdb6eb0c17c4a0542e0ccc3f190507f",
+      "git_sha": "46b29bee496a0e0e6fc8b3b8e2cd834190a0ac09"
+    },
+    {
+      "index": 57,
+      "bytes": 262144,
+      "sha256": "5cd83b085b8a3805e057356efb6f175f497c0bc95e757b0b966abc70c72f19b4",
+      "git_sha": "2982d2ae80291c468765f5f15426edc24cd4db59"
+    },
+    {
+      "index": 58,
+      "bytes": 262144,
+      "sha256": "38f0bb03b931d8d4184cd1e36fbb82eb541194c6d514813feb80d26176d4101d",
+      "git_sha": "fa599c2802adda7862def1dcb439cae1f1d37651"
+    },
+    {
+      "index": 59,
+      "bytes": 262144,
+      "sha256": "d5c12e509d8910285ab287a30a2b12c90ec1f9c6d9629c9cc0d41cba7d5ba435",
+      "git_sha": "e601e4b6a931a4aba1dcadbb61c3f932ae896fb5"
+    },
+    {
+      "index": 60,
+      "bytes": 262144,
+      "sha256": "e3ff802a56e1c1f31581a412ac280712b27b60b2876b7ff2c24c2c770e8bda93",
+      "git_sha": "d590a52b91224dcd21e9fe184182f58888bd9fbf"
+    },
+    {
+      "index": 61,
+      "bytes": 262144,
+      "sha256": "34d19d5e129c026ba4e4830d1b615b29236d99975144a8583dee4d0c3aac3284",
+      "git_sha": "92a388afbe74efaeb761325ca1a744f6eb67bac1"
+    },
+    {
+      "index": 62,
+      "bytes": 262144,
+      "sha256": "0c42464ddc6862f1a255889e790111f36995d738ac56de6fb09c6882cf4666dd",
+      "git_sha": "989e798334dbc0548592315e4f0b537e50f0ac24"
+    },
+    {
+      "index": 63,
+      "bytes": 262144,
+      "sha256": "e7205c37fcbf71f3012a1ef962d5b5c0191415749e55423680098cc1d2230651",
+      "git_sha": "d3e7dad452233fad6d3613e6b47c73f6d1a8c7b0"
+    },
+    {
+      "index": 64,
+      "bytes": 262144,
+      "sha256": "7b259f53cc219a7ccfce99409c1f8f0716e8bc98e49b67e7f2982dbe1c9cf9aa",
+      "git_sha": "56286c327258ad4e485ce1393478f31e2e8f644a"
+    },
+    {
+      "index": 65,
+      "bytes": 262144,
+      "sha256": "fefb7274ec9bc5808ed8d11b5590aa54480c929b885a78ae80251beae91acf86",
+      "git_sha": "39f9ef01fb69988db2cbf3280aef582be28ef437"
+    },
+    {
+      "index": 66,
+      "bytes": 262144,
+      "sha256": "d664a6966c889ff5bcbc9f0b6958a0c28b714d796947c0c03903c6b49269e2ca",
+      "git_sha": "bcb8fdb32284ea64eac0dae69df7d14b5504e52b"
+    },
+    {
+      "index": 67,
+      "bytes": 262144,
+      "sha256": "7f28b57631473496fe804b26bb9cf60cd9b388996d002dde029e24418eefe92c",
+      "git_sha": "4f6d9e7bbbaf76434219c2cbaebf85e0a9dad97a"
+    },
+    {
+      "index": 68,
+      "bytes": 214436,
+      "sha256": "0ea2cb113559cd868d4d8101ea804a60ecc124d7a0af4b5b2034ce94c3faff35",
+      "git_sha": "9bb673a7e43871d9ae8c592dd09252ac1df341a1"
+    }
+  ]
+}

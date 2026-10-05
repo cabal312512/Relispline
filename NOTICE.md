@@ -19,3 +19,11 @@ The evidence archive includes legally redistributable small source prefixes, der
 ## Optional comparison source
 
 Archived LTTB verification uses unmodified `jquery.flot.downsample.js` from Sveinn Steinarsson's [flot-downsample](https://github.com/sveinn-steinarsson/flot-downsample/tree/af872e0cbc0d45ee5f12f2be3faaf31ff1067667), copyright 2013 Sveinn Steinarsson, MIT. Its full license remains in the archived object and reconstructed file. It is optional research tooling, not runtime code. NumPy and test/plot packages are installed dependencies, not vendored or relicensed.
+
+## Certificate-study data and optional codecs
+
+**ElectricityLoadDiagrams20112014** — Artur Trindade (2015), [UCI source](https://archive.ics.uci.edu/dataset/321/electricityloaddiagrams20112014), DOI [10.24432/C58C86](https://doi.org/10.24432/C58C86), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Archived derived inputs retain selected MT001–040 client columns, native kW values and the stored nominal Portuguese 15-minute clock. Decimal comma values become binary64; source zero and daylight-saving conventions remain. No shifted channels, normalization or resampling.
+
+The certificate evidence also includes calibrated EEGMMIDB S012–016 prefixes under the ODC-By-1.0 terms and citations above. Source licenses were checked against the official dataset pages on 5 October 2026. The archive's NOTICE records per-source attribution separately from the project MIT license. Full databases and third-party paper PDFs are not bundled.
+
+FPZIP, Zstandard and optional ZFP bindings are installed dependencies with their own upstream licenses, not vendored or relicensed by this project.

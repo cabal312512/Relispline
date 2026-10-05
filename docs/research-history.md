@@ -5,7 +5,7 @@ simplification, an exact common-grid sweep, ordered event windows,
 independent-grid point search, and shared-time byte costs. This page connects
 their questions, implementation decisions and observed limits. It is based on
 the historical evidence already published with [v0.5.0](https://github.com/cabal312512/Relispline/releases/tag/v0.5.0).
-Later unpublished studies are outside this collection.
+The subsequent file-cost, certificate and interruption-revision studies are now included through the [certificate collection](certificates.md). Their original code rounds and observed data remain distinct from this publication adaptation.
 
 The current library is one implementation. Historical source is reconstructible
 from the evidence archive; old package trees and installers are not duplicated
@@ -162,3 +162,13 @@ data provenance and reconstructible historical source. The repository keeps
 compact summaries and an index instead of copying the entire archive into Git.
 Neither timing repetitions nor same-data correction runs create new independent
 samples. Unknown certificates remain unknown.
+
+## Later studies: file costs, necessary points and interruption behavior
+
+The file-cost study widened the delivered-format controls: compact original-index layouts, common/independent layouts, dense lossless FPZIP and identical transport choices. Error-only RDP, monotone cell/full-edge repair, graph-based root certificates and paid multistart BR were compared under explicit budgets. A baseline-first product preserves its actually completed original reference. External ZFP outputs use changed coordinates and are recorded as a separate representation, including failed geometric audits. This study added EEG S013–015 and electricity MT009–032 by a predeclared metadata protocol; unavailable EEG lengths and failures remain visible.
+
+The deterministic-certificate study moved root-domain inference before complete shape-graph construction, introduced conservative span domains, support/path closure and implicit constant-curve graphs, then profiled exact value evaluation and run-length constraints. Complete-output enumeration, direct/affine and scalar/run equivalence checks, independent source decoding and root witnesses tested these mechanisms. Existing first-study final data became known development inputs. A separately fixed S016/MT033–040 matrix compared three paid pipelines, not parameter-filtered favorable cases.
+
+The interruption revision retained completed bounds and audited incumbents when later work stopped, and placed repair initialization inside its stop handler. It reran all eighteen existing method/configuration pairs on the same six inputs. These r1 records supersede incomplete state reporting for method comparison, but do not add an independent validation cohort or justify causal speed ratios across rounds. Candidate and delivered output counts, graph completion, unfinished root work and full workflow time are reported separately. None of the eighteen r1 rows certifies a global point optimum; tight bounds and zero file gains both occur.
+
+The [portable module and evidence guide](certificates.md) links all raw records, protocols, source identities and supported reproduction commands. Full proof drafts and internal decision reports are not software artifacts and are excluded.

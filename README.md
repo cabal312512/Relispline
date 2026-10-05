@@ -23,7 +23,7 @@ python -m venv .venv
 
 On Windows, use `.venv\Scripts\python.exe` in place of `.venv/bin/python`. Open the local address printed by the command; the multi-curve view is at `/many`. The application sends no data to an external service.
 
-The [v0.5.1 release](https://github.com/cabal312512/Relispline/releases/tag/v0.5.1) contains a wheel, source distribution, public research collection, checksums and historical evidence archive. This update expands documentation and reproduction checks while retaining the 0.5.0 numerical implementation. Download the wheel and install its local filename with the same environment's `python -m pip install`. This project has not been published to PyPI.
+The [v0.6.0 release](https://github.com/cabal312512/Relispline/releases/tag/v0.6.0) contains a wheel, source distribution, public research collection, checksums and historical evidence archive. This release adds the deterministic certificate engine as a separate experimental API; existing simplification and UI defaults remain unchanged. Download the wheel and install its local filename with the same environment's `python -m pip install`. This project has not been published to PyPI.
 
 ```sh
 python -m relispline compress-bytes examples/bytes.csv --columns A B C --epsilon 2 0 0 --mode research --out out/toy.cgz --report out/toy.json
@@ -42,6 +42,18 @@ checked = audit_bytes({"x": x, "series": series}, result, epsilon=0)
 assert checked["valid"]
 print(result["total_vertices"], result["optimality"])
 ```
+
+## Necessary-vertex certificates
+
+The experimental [certificate module](docs/certificates.md) computes necessary original samples before constructing a full shape graph, safely reduces that graph and compares against paid complete-graph controls. It preserves the same strict relationship/error contract. Bounds concern points, not compressed bytes; decoded file selection includes a complete-original reference.
+
+```sh
+python -m pip install --cache-dir .cache/pip '.[certificates]'
+python -m relispline.certificates compress examples/bytes.csv --columns A B C --epsilon 2 0 0 --core-budget 5 --out out/certified.rlc --report out/certified.json
+python -m relispline.certificates audit examples/bytes.csv out/certified.rlc --columns A B C --epsilon 2 0 0
+```
+
+[Saved certificate results](research/results/interruption-r1.json) and [reproduction instructions](docs/certificates.md#saved-evidence-and-interpretation) include the complete paired matrix, profiles, ablations, failed/interrupted attempts and input provenance. A tight point bound can coexist with a larger candidate file; the delivery then falls back to the constructed original reference.
 
 ## What the experiments show
 
@@ -78,5 +90,4 @@ Stored binary64 values are interpreted exactly. Guarantees concern their piecewi
 
 Original code and icon: MIT, © 2026 cabal312512. Data retain their own licenses. Relispline is the public name of the project previously developed as CrossGuard; archived records preserve their historical identities.
 
-The public research collection covers the five original software studies.
-Unpublished research and manuscript materials are kept outside this repository.
+The public research collection covers the five original software studies and the later file-cost, deterministic-certificate and interruption-revision studies. Manuscripts, full theorem-proof drafts and internal research decision records are kept outside the repository and release attachments.

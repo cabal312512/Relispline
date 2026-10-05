@@ -9,7 +9,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BLOCKED_NAMES = {"closeout_report.md", "claim_evidence_map.md", "theory_rigidity.md"}
+BLOCKED_NAMES = {"closeout_report.md", "claim_evidence_map.md", "theory_rigidity.md", "theory_recheck.md", "decisions.md", "task.md"}
 BLOCKED_PARTS = {".venv", ".cache", ".tools", ".publication", "__pycache__", "paper", "browser-profile", "evidence", "dist", "build"}
 BLOCKED_SUFFIXES = {".pdf", ".tex", ".bib", ".bst", ".cls", ".aux", ".prof", ".pem", ".key"}
 PATTERNS = [
@@ -27,7 +27,7 @@ def main():
     problems = []
     for name in paths:
         path = Path(name)
-        if (path.name.lower() in BLOCKED_NAMES or path.suffix.lower() in BLOCKED_SUFFIXES
+        if (path.name.lower() in BLOCKED_NAMES or path.name.lower().startswith(('closeout_report','claim_evidence_map','theory_rigidity','theory_recheck')) or path.suffix.lower() in BLOCKED_SUFFIXES
                 or any(p.lower() in BLOCKED_PARTS or p.lower().startswith("dcc_") for p in path.parts)
                 or path.name.lower().startswith(".env") or "prompt" in path.name.lower()):
             problems.append({"path": name, "reason": "outside public scope"})

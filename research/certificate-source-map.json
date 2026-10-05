@@ -1,0 +1,158 @@
+{
+  "scope": "Numerical functions from the frozen r1 implementation; package-relative imports and removal of workspace orchestration only. No historical observation is a rerun of these adapters.",
+  "files": [
+    {
+      "original": "research/dcc_rigidity/engine.py",
+      "published": "relispline/certificates/engine.py",
+      "original_sha256": "a355c4817945b9619a2593e4a7644c3c72e9bd6b9766edd827c5edf2993b2fa6",
+      "published_sha256": "ab4a7459d0fffdf3da3e984c2613f9c962431c7fab81fabf041d07f4d0275d3a",
+      "adaptations": [
+        [
+          "from common import pairs",
+          "from .common import pairs"
+        ],
+        [
+          "from methods import check",
+          "from .methods import check"
+        ]
+      ]
+    },
+    {
+      "original": "research/dcc_next/methods.py",
+      "published": "relispline/certificates/methods.py",
+      "original_sha256": "4be2fc4c4ccf89aaf95cc032bd13432cd4f6b108981f1556b84c28c77d71d972",
+      "published_sha256": "79004f091be5bfe0eb8e43c258c55a3fb8350a7f1d5308b204d43df08608a9c4",
+      "adaptations": [
+        [
+          "from common import output,pairs",
+          "from .common import output,pairs"
+        ]
+      ]
+    },
+    {
+      "original": "research/dcc_next/audit.py",
+      "published": "relispline/certificates/audit.py",
+      "original_sha256": "2c9483f1876720f3530d7457c1bde6aeb612c7b7c29e57d8f3a67fa2388f5422",
+      "published_sha256": "2909843ca8a3c1c360e6ae9844dfafd2793091c8c34d382ac6f21a2c283bfb6e",
+      "adaptations": [
+        [
+          "from common import pairs",
+          "from .common import pairs"
+        ]
+      ]
+    },
+    {
+      "original": "research/dcc_next/codec.py",
+      "published": "relispline/certificates/codec.py",
+      "original_sha256": "1574932b7562b2ff12e188cc418772ca7c138d3892cb0d521e38c58cfc5147c8",
+      "published_sha256": "618acbcbaa651a7fddb65bac1afd99a2cb1297a126c6a75cfdca0168b91a46e8",
+      "adaptations": [
+        [
+          "from common import output,pairs",
+          "from .common import output,pairs"
+        ]
+      ]
+    },
+    {
+      "original": "research/dcc_rigidity/value_codec.py",
+      "published": "relispline/certificates/value_codec.py",
+      "original_sha256": "96d94e812db2508a237fa1e913f0a47bb93432fd2922b73cf6c3720f6a704856",
+      "published_sha256": "da5104fd6146a3fcb49be94d29adc612a0d6fed4694096c08a0488b6e0b5ab55",
+      "adaptations": [
+        [
+          "from codec import",
+          "from .codec import"
+        ]
+      ]
+    },
+    {
+      "original": "research/dcc_closeout/closeout_repair.py",
+      "published": "relispline/certificates/repair.py",
+      "original_sha256": "67faa9492ed071e3a101621ad1935e770649153ccece5ccca23225c6ff9ed270",
+      "published_sha256": "0bce1a5704f72e46e407826242e9a59e610bed9ad86641c31d057668e188b7cf",
+      "adaptations": [
+        [
+          "from methods import",
+          "from .methods import"
+        ]
+      ]
+    },
+    {
+      "original": "research/dcc_closeout/graph_state.py",
+      "published": "relispline/certificates/graphs.py",
+      "original_sha256": "be889ab0b919d1d3959a6477a53bdb709894147fa03a9c07d4b4bd7d7fe84247",
+      "published_sha256": "110482bdec8c75bfa58bd659797fe2ef5b1b87feb5234405e1311042c3dce1a6",
+      "adaptations": [
+        [
+          "from engine import",
+          "from .engine import"
+        ],
+        [
+          "from methods import",
+          "from .methods import"
+        ]
+      ]
+    },
+    {
+      "original": "research/dcc_closeout/closeout_pipeline.py",
+      "published": "relispline/certificates/pipeline.py",
+      "original_sha256": "0bfd7382a882af1ac2facd3e5aed6f26a17d4d14f377676abe2928398e98666e",
+      "published_sha256": "aa4f9e6b2cccff066683f8f770e0f5df182a4a20db3da1a169b34a918de1b530",
+      "adaptations": [
+        [
+          "from common import",
+          "from .common import"
+        ],
+        [
+          "from engine import",
+          "from .engine import"
+        ],
+        [
+          "from graph_state import",
+          "from .graphs import"
+        ],
+        [
+          "from methods import",
+          "from .methods import"
+        ],
+        [
+          "from closeout_repair import",
+          "from .repair import"
+        ],
+        [
+          "from audit import",
+          "from .audit import"
+        ],
+        [
+          "from encoding_control import",
+          "from .formats import"
+        ]
+      ]
+    },
+    {
+      "original": "research/dcc_rigidity/common.py",
+      "original_sha256": "c19b9e5a6913c9163f89dc6bcc46972061f827dd4ba15a5ee008a8cb3fb11037",
+      "extracted_functions": [
+        "pairs",
+        "output",
+        "full"
+      ]
+    },
+    {
+      "original": "research/dcc_next/evaluate.py",
+      "original_sha256": "e5b674882a6e0a48955063e0cabedaaf6bbee8defbce6705c30c076f73297013",
+      "extracted_functions": [
+        "geometry_key",
+        "formats"
+      ]
+    },
+    {
+      "original": "research/dcc_rigidity/encoding_control.py",
+      "original_sha256": "62b9217c97ff8803cd25bfb76e7ca734f8128198e9706cc655255abdd52ed966",
+      "extracted_functions": [
+        "fair_formats"
+      ]
+    }
+  ],
+  "published_hash_scope": "Git blob bytes (canonical LF line endings), not platform checkout bytes."
+}
