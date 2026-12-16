@@ -1,3 +1,9 @@
+<div align="center">
+  <img src=".github/ai-slop-banner.svg" alt="THIS IS AI SLOP — Built largely or entirely by AI" width="780">
+</div>
+
+---
+
 <img src="relispline/assets/icon.svg" width="64" height="64" alt="Relispline">
 
 # Relispline
